@@ -1,0 +1,15 @@
+   h1{
+    color: blue;
+   }
+   .bedroom{
+    background-color: aqua;
+   }
+   #kitchen{
+    color: coral;
+   }
+   .house>div{
+      background-color: gray;
+   }
+   .livingroom+div{
+      background-color: green;
+   }
